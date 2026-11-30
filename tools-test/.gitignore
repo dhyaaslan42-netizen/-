@@ -1,0 +1,4 @@
+node_modules/
+whisper-model/
+out/
+hf-test/renders/
