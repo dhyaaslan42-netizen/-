@@ -2,9 +2,9 @@ import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 S="/tmp/claude-0/s/446537099159/scratchpad"
 W,H=1080,1920
-fr=cv2.cvtColor(cv2.imread(S+"/thumb/f_52.3.jpg"),cv2.COLOR_BGR2RGB).astype(np.float32)
+fr=cv2.cvtColor(cv2.imread(S+"/thumb/g_54.1.jpg"),cv2.COLOR_BGR2RGB).astype(np.float32)
 # user frame: scale 0.95 around the face, original pixels only rescaled
-s=0.95; cx=756; Y0=430; sy0=430
+s=0.95; cx=690; Y0=360; sy0=430
 M=np.float32([[s,0,W/2-cx*s],[0,s,Y0-sy0*s]])
 user=cv2.warpAffine(fr,M,(W,H),flags=cv2.INTER_LANCZOS4,borderMode=cv2.BORDER_REPLICATE)
 # archival tent photo banner (public domain, 26 Feb 1959)
