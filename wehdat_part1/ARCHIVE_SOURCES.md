@@ -7,12 +7,12 @@ Nothing is AI-generated, and no photo is given a date it does not have.
 
 | File | What it shows | Date (verified) | Author / source | Licence | Used at |
 |---|---|---|---|---|---|
-| `A1_unrwa_1970_wehdat_camp_GeorgeNehmeh.jpg` | A girl carrying a toddler through the ruins of **Amman New Camp (Al-Wehdat camp)** after the fighting of September 1970 | **1970** (photo date) | George Nehmeh / **UNRWA**. Commons: https://commons.wikimedia.org/wiki/File:A_girl_carrying_a_toddler_walks_amid_the_ruins_of_Amman_New_refugee_camp_after_the_fighting_of_September_1970.jpg · UNRWA original: https://unrwa.photoshelter.com/galleries/C00009xWZSJER24M/G0000wed0lINrGjc/I0000VRsrcF7oAwE/Historic-Milestones | CC BY-SA 3.0 IGO | 4.20–5.86 s, 17.36–20.88 s, 22.00–23.74 s (always labelled "1970", never "1956") |
-| `A2_wehdat_camp_sunset_2013_Rehaga123.jpg` | Sunset over the rooftops and a minaret, taken **from a house inside Al-Wehdat camp** | 18 Dec 2013 | Rehaga123 (own work), Commons: https://commons.wikimedia.org/wiki/File:Wehdat_camp.jpg | CC BY-SA 4.0 | 0.00–2.56 s (hook) |
-| `A3_map_amman_wehdat_camp_OSM.png` | Locator map of Amman with the Al-Wehdat camp boundary | map made 27 Jan 2018 | Oceanflynn, base map © OpenStreetMap contributors. Commons: https://commons.wikimedia.org/wiki/File:Amman,_Jordan_with_location_of_Al-Wehdat_camp.png | CC0 (OSM data ODbL) | 13.18–15.20 s (baked-in English label removed, outline redrawn) |
-| `A4_salt_vs_wehdat_2018_Addustour.jpg` | Al-Wehdat player (No. 9, green & red kit) v Al-Salt, Jordanian league | 26 Aug 2018 | Sami Al-Khashman / Addustour newspaper. Commons: https://commons.wikimedia.org/wiki/File:مباراة_السلط_والوحدات_من_الدوري_الاردني_لكرة_القدم_لعام_2018-2019.jpg | CC BY-SA 4.0 | 32.82–34.90 s |
+| `A1_unrwa_1970_wehdat_camp_GeorgeNehmeh.jpg` | A girl carrying a toddler through the ruins of **Amman New Camp (Al-Wehdat camp)** after the fighting of September 1970 | **1970** (photo date) | George Nehmeh / **UNRWA**. Commons: https://commons.wikimedia.org/wiki/File:A_girl_carrying_a_toddler_walks_amid_the_ruins_of_Amman_New_refugee_camp_after_the_fighting_of_September_1970.jpg · UNRWA original: https://unrwa.photoshelter.com/galleries/C00009xWZSJER24M/G0000wed0lINrGjc/I0000VRsrcF7oAwE/Historic-Milestones | CC BY-SA 3.0 IGO | 4.34–5.97 s, 17.88–20.97 s, 22.42–24.02 s (never presented as 1956) |
+| `A2_wehdat_camp_sunset_2013_Rehaga123.jpg` | Sunset over the rooftops and a minaret, taken **from a house inside Al-Wehdat camp** | 18 Dec 2013 | Rehaga123 (own work), Commons: https://commons.wikimedia.org/wiki/File:Wehdat_camp.jpg | CC BY-SA 4.0 | 0.00–2.59 s (hook) |
+| `A3_map_amman_wehdat_camp_OSM.png` | Locator map of Amman with the Al-Wehdat camp boundary | map made 27 Jan 2018 | Oceanflynn, base map © OpenStreetMap contributors. Commons: https://commons.wikimedia.org/wiki/File:Amman,_Jordan_with_location_of_Al-Wehdat_camp.png | CC0 (OSM data ODbL) | 12.97–15.15 s (baked-in English label removed, outline redrawn) |
+| `A4_salt_vs_wehdat_2018_Addustour.jpg` | Al-Wehdat player (No. 9, green & red kit) v Al-Salt, Jordanian league | 26 Aug 2018 | Sami Al-Khashman / Addustour newspaper. Commons: https://commons.wikimedia.org/wiki/File:مباراة_السلط_والوحدات_من_الدوري_الاردني_لكرة_القدم_لعام_2018-2019.jpg | CC BY-SA 4.0 | 33.00–35.98 s |
 
-On-screen credits are shown on every archival shot.
+Credits are given in the post caption (`CREDITS_caption.txt`), not on screen, because only the creator's script appears on screen. Paste the caption credits when posting: CC BY-SA requires attribution.
 
 ## Supporting videos supplied by the creator (`03_additional_videos/`, originals in `00_backup_originals/`)
 
@@ -60,7 +60,7 @@ Cairo (variable, weights 200–1000) by Mohamed Gaber & Accademia di Belle Arti 
 ## Historical facts checked
 - Al-Wehdat camp (Amman New Camp) was set up by UNRWA in **1955** (UNRWA camp profile: https://www.unrwa.org/where-we-work/jordan/amman-new-camp).
 - Al-Wehdat club was founded in **1956** as **مركز شباب الوحدات** (Wikidata Q285649; Arabica https://3rabica.org/نادي_الوحدات; Arabic Post https://arabicpost.net/sports/2024/01/08/قصة-نادي-الوحدات-الأردني/).
-- "First ultras in Jordan's history": this is the narration's claim. I could **not** find an independent source that confirms or contradicts it. The on-screen text keeps it as a question ("أول ألتراس بتاريخ الأردن؟!").
+- "First ultras in Jordan's history": this is the narration's claim. I could **not** find an independent source that confirms or contradicts it. On screen it is written exactly as in the script.
 
 ## What could not be found or accessed (reported honestly)
 - **No verified photograph from 1956** of the camp, the youth centre building, the original dirt pitch, or the first teams was available. This environment cannot reach Facebook, Google Images, YouTube, Instagram, UNRWA.org or mokhayyam.com, and Wikimedia rate-limited further downloads. So the "1956" section uses a typographic 3D timeline and a map instead of a falsely dated photo.
