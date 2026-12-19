@@ -1,0 +1,23 @@
+{
+  "template": "map_route",
+  "map": "",
+  "points": [
+    [
+      0.3,
+      0.35,
+      "PORTLAND"
+    ],
+    [
+      0.55,
+      0.55,
+      "SEATTLE"
+    ],
+    [
+      0.7,
+      0.75,
+      "RENO"
+    ]
+  ],
+  "start": 0,
+  "dur": 5
+}

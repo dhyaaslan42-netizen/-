@@ -1,0 +1,228 @@
+{
+  "_template": "Cinematic Instagram Reel 9:16",
+  "_notes": "General cinematic reel. Captions on. Keep every shot <= 3.5s. Music peak aligned to shot 7.",
+  "_structure": [
+    "0-2.6s HOOK: shock headline over strongest image + impact",
+    "2.6-12s SETUP: 3 fast context shots, open loop question",
+    "12-18s TURN: flash transition + rehook line",
+    "18-22s CLIMAX: biggest reveal + braam",
+    "22-24s END: answer / CTA / loop"
+  ],
+  "meta": {
+    "title": "CHANGE_ME",
+    "format": "9x16",
+    "fps": 30
+  },
+  "style": {
+    "lut": "01_Cinematic_Teal_Orange",
+    "lut_mix": 0.7,
+    "grain": 0.18,
+    "vignette": "vignette_soft"
+  },
+  "video": [
+    {
+      "src": "01_assets/photos/shot_01.jpg",
+      "dur": 2.6,
+      "motion": "push_in_fast",
+      "transition": "cut",
+      "tdur": 0.4,
+      "fit": "cover",
+      "_replace_with": "HOOK: the single most striking image"
+    },
+    {
+      "src": "01_assets/photos/shot_02.jpg",
+      "dur": 3.0,
+      "motion": "pan_left",
+      "transition": "whip_left",
+      "tdur": 0.35,
+      "fit": "cover",
+      "_replace_with": "context shot"
+    },
+    {
+      "src": "01_assets/photos/shot_03.jpg",
+      "dur": 3.2,
+      "motion": "push_in",
+      "transition": "zoom_in",
+      "tdur": 0.4,
+      "fit": "cover",
+      "_replace_with": "detail / reveal"
+    },
+    {
+      "src": "01_assets/photos/shot_04.jpg",
+      "dur": 3.0,
+      "motion": "pan_right",
+      "transition": "crossfade",
+      "tdur": 0.5,
+      "fit": "cover",
+      "_replace_with": "escalation"
+    },
+    {
+      "src": "01_assets/photos/shot_05.jpg",
+      "dur": 3.2,
+      "motion": "push_in_left",
+      "transition": "flash",
+      "tdur": 0.3,
+      "fit": "cover",
+      "_replace_with": "turning point",
+      "accent": "flash"
+    },
+    {
+      "src": "01_assets/photos/shot_06.jpg",
+      "dur": 3.0,
+      "motion": "drift",
+      "transition": "whip_right",
+      "tdur": 0.35,
+      "fit": "cover",
+      "_replace_with": "consequence"
+    },
+    {
+      "src": "01_assets/photos/shot_07.jpg",
+      "dur": 3.6,
+      "motion": "push_in_slow",
+      "transition": "dip_black",
+      "tdur": 0.6,
+      "fit": "cover",
+      "_replace_with": "payoff / climax image"
+    },
+    {
+      "src": "01_assets/photos/shot_08.jpg",
+      "dur": 3.0,
+      "motion": "static",
+      "transition": "crossfade",
+      "tdur": 0.6,
+      "fit": "cover",
+      "_replace_with": "end card / loop back to hook"
+    }
+  ],
+  "graphics": [
+    {
+      "template": "headline",
+      "text": "HOOK HEADLINE",
+      "highlight": "KEY WORD",
+      "start": 0.1,
+      "dur": 2.4
+    },
+    {
+      "template": "label",
+      "text": "TRUE STORY",
+      "start": 2.8,
+      "dur": 2.5
+    },
+    {
+      "template": "headline",
+      "text": "BUT THEN…",
+      "style": "slide",
+      "size": 110,
+      "start": 11.9,
+      "dur": 1.8,
+      "y": 0.4
+    },
+    {
+      "template": "cta",
+      "buttons": [
+        "FOLLOW",
+        "SHARE",
+        "SAVE"
+      ],
+      "colors": [
+        "#E50914",
+        "#1D9BF0",
+        "#F5B700"
+      ],
+      "start": 22.0,
+      "dur": 2.4
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "words_file": "02_audio/voice/vo.words.json",
+    "offset": 0.3,
+    "max_words": 3,
+    "size": 74,
+    "y": 0.72,
+    "highlight": "#FFD400"
+  },
+  "audio": {
+    "target_lufs": -14,
+    "true_peak": -1.0,
+    "voice": [
+      {
+        "src": "02_audio/voice/vo.wav",
+        "start": 0.3,
+        "preset": "cinematic_voice",
+        "gain_db": 0
+      }
+    ],
+    "music": [
+      {
+        "src": "05_MUSIC_LIBRARY/historical_epic_orchestral/STUDIO_epic_taiko_build_90bpm_Dm.wav",
+        "start": 0,
+        "end": 24.6,
+        "fade_in": 1.5,
+        "fade_out": 2.5,
+        "duck": true
+      }
+    ],
+    "sfx": [
+      {
+        "src": "04_SOUND_EFFECTS/01_cinematic/impacts/STUDIO_impact_cinematic_01.wav",
+        "start": 0,
+        "gain_db": -4,
+        "_at_shot": 1
+      },
+      {
+        "src": "04_SOUND_EFFECTS/02_transitions/whoosh/STUDIO_whoosh_fast.wav",
+        "start": 2.35,
+        "gain_db": -10,
+        "_at_shot": 2
+      },
+      {
+        "src": "04_SOUND_EFFECTS/02_transitions/whoosh/STUDIO_whoosh_medium.wav",
+        "start": 5.15,
+        "gain_db": -10,
+        "_at_shot": 3
+      },
+      {
+        "src": "04_SOUND_EFFECTS/01_cinematic/impacts/STUDIO_impact_cinematic_02_tight.wav",
+        "start": 11.8,
+        "gain_db": -6,
+        "_at_shot": 5
+      },
+      {
+        "src": "04_SOUND_EFFECTS/02_transitions/whoosh/STUDIO_whoosh_fast.wav",
+        "start": 14.75,
+        "gain_db": -10,
+        "_at_shot": 6
+      },
+      {
+        "src": "04_SOUND_EFFECTS/01_cinematic/trailer/STUDIO_braam_dark.wav",
+        "start": 18.0,
+        "gain_db": -6,
+        "_at_shot": 7
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "file": "08_OVERLAYS/light_leaks/light_leak_03_golden_hour_SCREEN.mp4",
+      "blend": "screen",
+      "opacity": 0.45,
+      "start": 8.8,
+      "dur": 2.5
+    }
+  ],
+  "export": [
+    "instagram_reels"
+  ],
+  "_timeline_starts": [
+    0.0,
+    2.6,
+    5.6,
+    8.8,
+    11.8,
+    15.0,
+    18.0,
+    21.6
+  ],
+  "_total_seconds": 24.6
+}

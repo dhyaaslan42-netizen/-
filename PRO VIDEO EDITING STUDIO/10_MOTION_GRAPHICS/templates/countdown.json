@@ -1,0 +1,6 @@
+{
+  "template": "countdown",
+  "from": 3,
+  "start": 0,
+  "dur": 3
+}

@@ -1,0 +1,19 @@
+{
+  "channel_name": "CHANGE_ME",
+  "handle": "@change_me",
+  "accent": "#E50914",
+  "secondary": "#F5B700",
+  "text": "#FFFFFF",
+  "font_pairing": "1 Breaking/shock (Alexandria Black + Anton)",
+  "cta_ar": [
+    "تابع",
+    "شارك",
+    "احفظ"
+  ],
+  "cta_en": [
+    "FOLLOW",
+    "SHARE",
+    "SAVE"
+  ],
+  "captions_highlight": "#FFD400"
+}

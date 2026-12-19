@@ -1,0 +1,219 @@
+{
+  "_template": "Football Story Reel",
+  "_notes": "Add 04_SOUND_EFFECTS/04_sports/crowd/* under shots 2 and 6 (gain -16 / -8). Faster cuts allowed (2-3s).",
+  "_structure": [
+    "HOOK stat/claim + crowd roar",
+    "WHO + stadium",
+    "CHALLENGE",
+    "STATS counter",
+    "RIVAL",
+    "THE MOMENT: flash + crowd explosion",
+    "LEGACY + CTA"
+  ],
+  "meta": {
+    "title": "CHANGE_ME",
+    "format": "9x16",
+    "fps": 30
+  },
+  "style": {
+    "lut": "07_Sports_Cinematic",
+    "lut_mix": 0.75,
+    "grain": 0.12,
+    "vignette": "vignette_soft"
+  },
+  "video": [
+    {
+      "src": "01_assets/photos/shot_01.jpg",
+      "dur": 2.4,
+      "motion": "shake_in",
+      "transition": "cut",
+      "tdur": 0.4,
+      "fit": "cover",
+      "_replace_with": "HOOK: player/celebration moment"
+    },
+    {
+      "src": "01_assets/photos/shot_02.jpg",
+      "dur": 2.8,
+      "motion": "push_in_fast",
+      "transition": "whip_left",
+      "tdur": 0.3,
+      "fit": "cover",
+      "_replace_with": "stadium wide"
+    },
+    {
+      "src": "01_assets/photos/shot_03.jpg",
+      "dur": 3.0,
+      "motion": "pan_right",
+      "transition": "whip_right",
+      "tdur": 0.3,
+      "fit": "cover",
+      "_replace_with": "player portrait"
+    },
+    {
+      "src": "01_assets/photos/shot_04.jpg",
+      "dur": 3.0,
+      "motion": "push_in",
+      "transition": "glitch",
+      "tdur": 0.3,
+      "fit": "cover",
+      "_replace_with": "stat moment",
+      "accent": "glitch"
+    },
+    {
+      "src": "01_assets/photos/shot_05.jpg",
+      "dur": 3.0,
+      "motion": "pan_left",
+      "transition": "whip_left",
+      "tdur": 0.3,
+      "fit": "cover",
+      "_replace_with": "rival / obstacle"
+    },
+    {
+      "src": "01_assets/photos/shot_06.jpg",
+      "dur": 3.4,
+      "motion": "push_in_fast",
+      "transition": "flash",
+      "tdur": 0.25,
+      "fit": "cover",
+      "_replace_with": "THE moment (goal / final)",
+      "accent": "flash"
+    },
+    {
+      "src": "01_assets/photos/shot_07.jpg",
+      "dur": 3.4,
+      "motion": "pull_out",
+      "transition": "dip_black",
+      "tdur": 0.5,
+      "fit": "cover",
+      "_replace_with": "trophy / aftermath"
+    }
+  ],
+  "graphics": [
+    {
+      "template": "headline",
+      "text": "HE DID THE IMPOSSIBLE",
+      "highlight": "",
+      "start": 0.1,
+      "dur": 2.2,
+      "accent": "#00D26A"
+    },
+    {
+      "template": "lower_third",
+      "text": "PLAYER NAME",
+      "sub": "Club · Position",
+      "start": 5.5,
+      "dur": 2.6,
+      "accent": "#00D26A"
+    },
+    {
+      "template": "stat",
+      "value": 91,
+      "label": "GOALS IN ONE YEAR",
+      "start": 8.399999999999999,
+      "dur": 2.7,
+      "accent": "#00D26A"
+    },
+    {
+      "template": "cta",
+      "buttons": [
+        "FOLLOW FOR MORE"
+      ],
+      "colors": [
+        "#00D26A"
+      ],
+      "start": 18.400000000000002,
+      "dur": 2.4
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "words_file": "02_audio/voice/vo.words.json",
+    "offset": 0.3,
+    "max_words": 3,
+    "size": 74,
+    "y": 0.72,
+    "highlight": "#FFD400"
+  },
+  "audio": {
+    "target_lufs": -14,
+    "true_peak": -1.0,
+    "voice": [
+      {
+        "src": "02_audio/voice/vo.wav",
+        "start": 0.3,
+        "preset": "sports_commentary",
+        "gain_db": 0
+      }
+    ],
+    "music": [
+      {
+        "src": "05_MUSIC_LIBRARY/sports_motivation/STUDIO_sports_drive_124bpm.wav",
+        "start": 0,
+        "end": 21.0,
+        "fade_in": 1.5,
+        "fade_out": 2.5,
+        "duck": true
+      }
+    ],
+    "sfx": [
+      {
+        "src": "04_SOUND_EFFECTS/04_sports/tension/STUDIO_tension_pulse_96bpm.wav",
+        "start": 0,
+        "gain_db": -14,
+        "_at_shot": 1
+      },
+      {
+        "src": "04_SOUND_EFFECTS/02_transitions/whoosh/STUDIO_whoosh_fast.wav",
+        "start": 2.15,
+        "gain_db": -10,
+        "_at_shot": 2
+      },
+      {
+        "src": "04_SOUND_EFFECTS/02_transitions/whoosh/STUDIO_whoosh_fast.wav",
+        "start": 4.95,
+        "gain_db": -10,
+        "_at_shot": 3
+      },
+      {
+        "src": "04_SOUND_EFFECTS/02_transitions/glitch/STUDIO_glitch_01.wav",
+        "start": 8.1,
+        "gain_db": -12,
+        "_at_shot": 4
+      },
+      {
+        "src": "04_SOUND_EFFECTS/02_transitions/whoosh/STUDIO_whoosh_fast.wav",
+        "start": 10.95,
+        "gain_db": -10,
+        "_at_shot": 5
+      },
+      {
+        "src": "04_SOUND_EFFECTS/01_cinematic/impacts/STUDIO_impact_cinematic_01.wav",
+        "start": 14.2,
+        "gain_db": -4,
+        "_at_shot": 6
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "file": "08_OVERLAYS/flares_rays/anamorphic_flare_sweep_3s_SCREEN.mp4",
+      "blend": "screen",
+      "opacity": 0.6,
+      "start": 14.2,
+      "dur": 3.0
+    }
+  ],
+  "export": [
+    "instagram_reels"
+  ],
+  "_timeline_starts": [
+    0.0,
+    2.4,
+    5.2,
+    8.2,
+    11.2,
+    14.2,
+    17.6
+  ],
+  "_total_seconds": 21.0
+}

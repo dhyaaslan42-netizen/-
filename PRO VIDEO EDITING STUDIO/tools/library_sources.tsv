@@ -1,0 +1,61 @@
+# tool	type	query	dest	n	min_dur	max_dur
+openverse	audio	cinematic impact	04_SOUND_EFFECTS/01_cinematic/impacts	3	0.2	10
+openverse	audio	riser	04_SOUND_EFFECTS/01_cinematic/risers	3	1	15
+openverse	audio	whoosh	04_SOUND_EFFECTS/02_transitions/whoosh	4	0.2	4
+openverse	audio	glitch	04_SOUND_EFFECTS/02_transitions/glitch	3	0.2	4
+openverse	audio	braam	04_SOUND_EFFECTS/01_cinematic/trailer	2	1	15
+openverse	audio	stadium crowd	04_SOUND_EFFECTS/04_sports/crowd	2	5	60
+openverse	audio	ball kick	04_SOUND_EFFECTS/04_sports/impact	3	0.1	3
+openverse	audio	notification	04_SOUND_EFFECTS/06_additional/ui_digital	2	0.1	3
+openverse	audio	camera shutter	04_SOUND_EFFECTS/03_documentary/camera	2	0.1	4
+openverse	audio	typewriter	04_SOUND_EFFECTS/03_documentary/typewriter	2	1	20
+openverse	audio	film projector	04_SOUND_EFFECTS/03_documentary/projector	2	2	40
+openverse	audio	radio static	04_SOUND_EFFECTS/03_documentary/radio_tape	2	1	30
+openverse	audio	paper rustle	04_SOUND_EFFECTS/03_documentary/paper	2	0.5	10
+openverse	audio	referee whistle	04_SOUND_EFFECTS/04_sports/whistle	2	0.2	5
+openverse	audio	crowd cheering	04_SOUND_EFFECTS/04_sports/crowd	2	3	60
+openverse	audio	thunder	04_SOUND_EFFECTS/05_atmospheric/rain_thunder	2	2	30
+openverse	audio	rain	04_SOUND_EFFECTS/05_atmospheric/rain_thunder	2	5	60
+openverse	audio	fire crackling	04_SOUND_EFFECTS/05_atmospheric/fire	2	5	60
+openverse	audio	night ambience crickets	04_SOUND_EFFECTS/05_atmospheric/night	2	5	60
+openverse	audio	room tone	04_SOUND_EFFECTS/05_atmospheric/room_tone	1	5	60
+openverse	audio	footsteps	04_SOUND_EFFECTS/06_additional/footsteps	2	1	15
+openverse	audio	horse gallop	04_SOUND_EFFECTS/06_additional/horses	2	1	20
+openverse	audio	glass break	04_SOUND_EFFECTS/06_additional/metal_glass	2	0.3	5
+openverse	audio	metal impact	04_SOUND_EFFECTS/06_additional/metal_glass	2	0.2	5
+openverse	audio	door slam	04_SOUND_EFFECTS/06_additional/doors	2	0.3	5
+openverse	audio	downlifter	04_SOUND_EFFECTS/01_cinematic/downlifters	2	1	12
+openverse	audio	swoosh	04_SOUND_EFFECTS/02_transitions/swish	3	0.2	3
+commons	audio	thunder	04_SOUND_EFFECTS/05_atmospheric/rain_thunder	3	1	60
+commons	audio	rain sound	04_SOUND_EFFECTS/05_atmospheric/rain_thunder	2	5	120
+commons	audio	wind sound	04_SOUND_EFFECTS/05_atmospheric/wind	2	5	120
+commons	audio	fire crackling	04_SOUND_EFFECTS/05_atmospheric/fire	2	5	120
+commons	audio	crickets night	04_SOUND_EFFECTS/05_atmospheric/night	2	5	120
+commons	audio	stadium crowd	04_SOUND_EFFECTS/04_sports/crowd	3	5	120
+commons	audio	football fans chanting	04_SOUND_EFFECTS/04_sports/crowd	2	5	120
+commons	audio	whistle referee	04_SOUND_EFFECTS/04_sports/whistle	2	0.3	15
+commons	audio	camera shutter	04_SOUND_EFFECTS/03_documentary/camera	2	0.1	10
+commons	audio	film projector	04_SOUND_EFFECTS/03_documentary/projector	2	2	90
+commons	audio	typewriter	04_SOUND_EFFECTS/03_documentary/typewriter	2	1	60
+commons	audio	radio static noise	04_SOUND_EFFECTS/03_documentary/radio_tape	2	1	60
+commons	audio	paper rustling	04_SOUND_EFFECTS/03_documentary/paper	2	1	60
+commons	audio	horse hooves gallop	04_SOUND_EFFECTS/06_additional/horses	2	1	60
+commons	audio	footsteps	04_SOUND_EFFECTS/06_additional/footsteps	2	1	60
+commons	audio	glass breaking	04_SOUND_EFFECTS/06_additional/metal_glass	2	0.3	15
+commons	audio	door closing	04_SOUND_EFFECTS/06_additional/doors	2	0.3	15
+commons	audio	clock ticking	04_SOUND_EFFECTS/06_additional/clock	1	2	60
+commons	audio	heartbeat	04_SOUND_EFFECTS/06_additional/heartbeat	1	2	60
+commons	audio	Kevin MacLeod cinematic	05_MUSIC_LIBRARY/cinematic_documentary	3	40	420
+commons	audio	Kevin MacLeod suspense	05_MUSIC_LIBRARY/dark_mystery_suspense	3	40	420
+commons	audio	Kevin MacLeod dark	05_MUSIC_LIBRARY/dark_mystery_suspense	2	40	420
+commons	audio	Kevin MacLeod epic	05_MUSIC_LIBRARY/historical_epic_orchestral	2	40	420
+commons	audio	Beethoven symphony Musopen	05_MUSIC_LIBRARY/historical_epic_orchestral	2	60	600
+commons	audio	Holst Mars Bringer of War	05_MUSIC_LIBRARY/historical_epic_orchestral	1	60	600
+commons	audio	Chopin nocturne piano	05_MUSIC_LIBRARY/emotional_piano	2	60	420
+commons	audio	Satie Gymnopedie	05_MUSIC_LIBRARY/emotional_piano	1	60	420
+commons	audio	Kevin MacLeod piano	05_MUSIC_LIBRARY/emotional_piano	2	40	420
+commons	audio	Kevin MacLeod rock action	05_MUSIC_LIBRARY/sports_motivation	2	40	420
+commons	audio	Kevin MacLeod ambient	05_MUSIC_LIBRARY/ambient_background	2	40	420
+commons	audio	Kevin MacLeod tension	05_MUSIC_LIBRARY/tension_building	2	40	420
+commons	audio	Grieg In the Hall of the Mountain King	05_MUSIC_LIBRARY/tension_building	1	60	600
+commons	audio	Kevin MacLeod heroic	05_MUSIC_LIBRARY/powerful_endings	2	40	420

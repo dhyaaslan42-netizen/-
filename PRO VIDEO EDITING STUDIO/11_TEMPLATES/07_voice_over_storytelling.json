@@ -1,0 +1,141 @@
+{
+  "_template": "Voice Over Storytelling",
+  "_notes": "Re-time 'dur' of each shot to the sentence timings in vo.words.json (new_project.py --auto-time does it).",
+  "_structure": [
+    "One image per sentence; cut ON the sentence start",
+    "Captions carry the retention",
+    "Music emotional, -16 dB under voice"
+  ],
+  "meta": {
+    "title": "CHANGE_ME",
+    "format": "9x16",
+    "fps": 30
+  },
+  "style": {
+    "lut": "08_Natural_Skin_Tones",
+    "lut_mix": 0.6,
+    "grain": 0.12,
+    "vignette": "vignette_soft"
+  },
+  "video": [
+    {
+      "src": "01_assets/photos/shot_01.jpg",
+      "dur": 4.0,
+      "motion": "push_in_slow",
+      "transition": "cut",
+      "tdur": 0.6,
+      "fit": "blur_fill",
+      "_replace_with": "opening image matching first sentence"
+    },
+    {
+      "src": "01_assets/photos/shot_02.jpg",
+      "dur": 4.0,
+      "motion": "pan_right",
+      "transition": "crossfade",
+      "tdur": 0.6,
+      "fit": "blur_fill",
+      "_replace_with": "sentence 2"
+    },
+    {
+      "src": "01_assets/photos/shot_03.jpg",
+      "dur": 4.0,
+      "motion": "push_in",
+      "transition": "crossfade",
+      "tdur": 0.6,
+      "fit": "blur_fill",
+      "_replace_with": "sentence 3"
+    },
+    {
+      "src": "01_assets/photos/shot_04.jpg",
+      "dur": 4.0,
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "tdur": 0.6,
+      "fit": "blur_fill",
+      "_replace_with": "sentence 4"
+    },
+    {
+      "src": "01_assets/photos/shot_05.jpg",
+      "dur": 4.0,
+      "motion": "push_in_slow",
+      "transition": "crossfade",
+      "tdur": 0.6,
+      "fit": "blur_fill",
+      "_replace_with": "sentence 5"
+    },
+    {
+      "src": "01_assets/photos/shot_06.jpg",
+      "dur": 4.0,
+      "motion": "pull_out",
+      "transition": "dip_black",
+      "tdur": 0.6,
+      "fit": "blur_fill",
+      "_replace_with": "closing image"
+    }
+  ],
+  "graphics": [],
+  "captions": {
+    "enabled": true,
+    "words_file": "02_audio/voice/vo.words.json",
+    "offset": 0.3,
+    "max_words": 3,
+    "size": 74,
+    "y": 0.72,
+    "highlight": "#FFD400"
+  },
+  "audio": {
+    "target_lufs": -14,
+    "true_peak": -1.0,
+    "voice": [
+      {
+        "src": "02_audio/voice/vo.wav",
+        "start": 0.3,
+        "preset": "voice_over_clean",
+        "gain_db": 0
+      }
+    ],
+    "music": [
+      {
+        "src": "05_MUSIC_LIBRARY/emotional_piano/STUDIO_emotional_piano_66bpm_Am.wav",
+        "start": 0,
+        "end": 24.0,
+        "fade_in": 1.5,
+        "fade_out": 2.5,
+        "duck": true
+      }
+    ],
+    "sfx": [
+      {
+        "src": "04_SOUND_EFFECTS/02_transitions/swish/STUDIO_swish_01.wav",
+        "start": 3.85,
+        "gain_db": -12,
+        "_at_shot": 2
+      },
+      {
+        "src": "04_SOUND_EFFECTS/02_transitions/swish/STUDIO_swish_01.wav",
+        "start": 11.85,
+        "gain_db": -12,
+        "_at_shot": 4
+      },
+      {
+        "src": "04_SOUND_EFFECTS/01_cinematic/suspense_hits/STUDIO_suspense_hit_01.wav",
+        "start": 20.0,
+        "gain_db": -5,
+        "_at_shot": 6
+      }
+    ]
+  },
+  "overlays": [],
+  "export": [
+    "instagram_reels"
+  ],
+  "_timeline_starts": [
+    0.0,
+    4.0,
+    8.0,
+    12.0,
+    16.0,
+    20.0
+  ],
+  "_total_seconds": 24.0
+}

@@ -1,0 +1,234 @@
+{
+  "_template": "YouTube Documentary 16:9",
+  "_notes": "Long-form: chapters every 2-4 min; rehook at each chapter; letterbox 2.39 optional; captions burnt-in off by default on YouTube (upload SRT instead).",
+  "_structure": [
+    "0-30s COLD OPEN + promise",
+    "TITLE CARD",
+    "CH1 context (archive)",
+    "MAP/TIMELINE",
+    "CH2 conflict",
+    "EVIDENCE",
+    "CONCLUSION + end screen (last 20s on YouTube)"
+  ],
+  "meta": {
+    "title": "CHANGE_ME",
+    "format": "16x9",
+    "fps": 30
+  },
+  "style": {
+    "lut": "10_Film_Emulation",
+    "lut_mix": 0.75,
+    "grain": 0.2,
+    "vignette": "vignette_soft",
+    "letterbox": 2.39
+  },
+  "video": [
+    {
+      "src": "01_assets/photos/shot_01.jpg",
+      "dur": 5.0,
+      "motion": "push_in_slow",
+      "transition": "cut",
+      "tdur": 0.4,
+      "fit": "cover",
+      "_replace_with": "COLD OPEN: strongest moment of the film"
+    },
+    {
+      "src": "01_assets/photos/shot_02.jpg",
+      "dur": 4.0,
+      "motion": "static",
+      "transition": "dip_black",
+      "tdur": 0.8,
+      "fit": "cover",
+      "_replace_with": "TITLE CARD background"
+    },
+    {
+      "src": "01_assets/photos/shot_03.jpg",
+      "dur": 6.0,
+      "motion": "pan_right",
+      "transition": "dissolve",
+      "tdur": 1.0,
+      "fit": "cover",
+      "_replace_with": "chapter 1 establishing"
+    },
+    {
+      "src": "01_assets/photos/shot_04.jpg",
+      "dur": 6.0,
+      "motion": "push_in",
+      "transition": "crossfade",
+      "tdur": 0.8,
+      "fit": "cover",
+      "_replace_with": "chapter 1 detail",
+      "look": "archive"
+    },
+    {
+      "src": "01_assets/photos/shot_05.jpg",
+      "dur": 6.0,
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "tdur": 0.8,
+      "fit": "cover",
+      "_replace_with": "map / timeline"
+    },
+    {
+      "src": "01_assets/photos/shot_06.jpg",
+      "dur": 6.0,
+      "motion": "push_in",
+      "transition": "dip_black",
+      "tdur": 1.0,
+      "fit": "cover",
+      "_replace_with": "chapter 2: conflict"
+    },
+    {
+      "src": "01_assets/photos/shot_07.jpg",
+      "dur": 6.0,
+      "motion": "drift",
+      "transition": "crossfade",
+      "tdur": 0.8,
+      "fit": "cover",
+      "_replace_with": "evidence"
+    },
+    {
+      "src": "01_assets/photos/shot_08.jpg",
+      "dur": 7.0,
+      "motion": "push_in_slow",
+      "transition": "dip_black",
+      "tdur": 1.2,
+      "fit": "cover",
+      "_replace_with": "conclusion"
+    }
+  ],
+  "graphics": [
+    {
+      "template": "headline",
+      "text": "FILM TITLE",
+      "role": "cinematic",
+      "size": 120,
+      "start": 5.3,
+      "dur": 3.2,
+      "y": 0.5,
+      "style": "slide"
+    },
+    {
+      "template": "label",
+      "text": "CHAPTER 1",
+      "start": 9.4,
+      "dur": 3.0,
+      "x": 0.05,
+      "y": 0.08
+    },
+    {
+      "template": "timeline",
+      "events": [
+        [
+          "1914",
+          "event"
+        ],
+        [
+          "1918",
+          "event"
+        ],
+        [
+          "1939",
+          "event"
+        ]
+      ],
+      "start": 21.4,
+      "dur": 5.0
+    },
+    {
+      "template": "label",
+      "text": "CHAPTER 2",
+      "start": 27.4,
+      "dur": 3.0,
+      "x": 0.05,
+      "y": 0.08
+    },
+    {
+      "template": "cta",
+      "buttons": [
+        "SUBSCRIBE"
+      ],
+      "start": 41.5,
+      "dur": 3.5,
+      "y": 0.85
+    }
+  ],
+  "captions": {
+    "enabled": false,
+    "words_file": "02_audio/voice/vo.words.json",
+    "offset": 0.3,
+    "max_words": 6,
+    "size": 56,
+    "y": 0.86,
+    "highlight": "#FFD400"
+  },
+  "audio": {
+    "target_lufs": -14,
+    "true_peak": -1.0,
+    "voice": [
+      {
+        "src": "02_audio/voice/vo.wav",
+        "start": 0.3,
+        "preset": "deep_documentary_voice",
+        "gain_db": 0
+      }
+    ],
+    "music": [
+      {
+        "src": "05_MUSIC_LIBRARY/historical_epic_orchestral/STUDIO_epic_taiko_build_90bpm_Dm.wav",
+        "start": 0,
+        "end": 46.0,
+        "fade_in": 1.5,
+        "fade_out": 2.5,
+        "duck": true
+      }
+    ],
+    "sfx": [
+      {
+        "src": "04_SOUND_EFFECTS/01_cinematic/bass_hits/STUDIO_sub_boom_01.wav",
+        "start": 0,
+        "gain_db": -5,
+        "_at_shot": 1
+      },
+      {
+        "src": "04_SOUND_EFFECTS/01_cinematic/impacts/STUDIO_impact_cinematic_01.wav",
+        "start": 5.0,
+        "gain_db": -4,
+        "_at_shot": 2
+      },
+      {
+        "src": "04_SOUND_EFFECTS/03_documentary/camera/STUDIO_camera_shutter.wav",
+        "start": 14.95,
+        "gain_db": -8,
+        "_at_shot": 4
+      },
+      {
+        "src": "04_SOUND_EFFECTS/01_cinematic/suspense_hits/STUDIO_suspense_hit_01.wav",
+        "start": 27.0,
+        "gain_db": -5,
+        "_at_shot": 6
+      },
+      {
+        "src": "04_SOUND_EFFECTS/01_cinematic/trailer/STUDIO_braam_dark.wav",
+        "start": 39.0,
+        "gain_db": -6,
+        "_at_shot": 8
+      }
+    ]
+  },
+  "overlays": [],
+  "export": [
+    "youtube_1080p_h264"
+  ],
+  "_timeline_starts": [
+    0.0,
+    5.0,
+    9.0,
+    15.0,
+    21.0,
+    27.0,
+    33.0,
+    39.0
+  ],
+  "_total_seconds": 46.0
+}

@@ -1,0 +1,15 @@
+{
+  "template": "cta",
+  "buttons": [
+    "FOLLOW",
+    "SHARE",
+    "SAVE"
+  ],
+  "colors": [
+    "#E50914",
+    "#1D9BF0",
+    "#F5B700"
+  ],
+  "start": 0,
+  "dur": 3
+}

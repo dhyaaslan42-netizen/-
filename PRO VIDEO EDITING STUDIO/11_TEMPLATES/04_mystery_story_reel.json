@@ -1,0 +1,206 @@
+{
+  "_template": "Mystery Story Reel",
+  "_notes": "Use silence before the last line. Never 'solve' the mystery if the sources don't.",
+  "_structure": [
+    "HOOK question",
+    "SETTING",
+    "CLUE",
+    "WITNESS (glitch)",
+    "THEORY",
+    "OPEN LOOP ending -> comments"
+  ],
+  "meta": {
+    "title": "CHANGE_ME",
+    "format": "9x16",
+    "fps": 30
+  },
+  "style": {
+    "lut": "03_Moody_Blue",
+    "lut_mix": 0.8,
+    "grain": 0.25,
+    "vignette": "vignette_soft"
+  },
+  "video": [
+    {
+      "src": "01_assets/photos/shot_01.jpg",
+      "dur": 3.0,
+      "motion": "push_in_slow",
+      "transition": "cut",
+      "tdur": 0.4,
+      "fit": "cover",
+      "_replace_with": "HOOK: the unexplained image",
+      "look": "flashback"
+    },
+    {
+      "src": "01_assets/photos/shot_02.jpg",
+      "dur": 3.5,
+      "motion": "drift",
+      "transition": "dip_black",
+      "tdur": 0.6,
+      "fit": "cover",
+      "_replace_with": "the setting at night"
+    },
+    {
+      "src": "01_assets/photos/shot_03.jpg",
+      "dur": 3.5,
+      "motion": "push_in",
+      "transition": "dissolve",
+      "tdur": 0.7,
+      "fit": "cover",
+      "_replace_with": "the clue"
+    },
+    {
+      "src": "01_assets/photos/shot_04.jpg",
+      "dur": 3.0,
+      "motion": "pan_left",
+      "transition": "glitch",
+      "tdur": 0.3,
+      "fit": "cover",
+      "_replace_with": "the witness / document",
+      "accent": "glitch"
+    },
+    {
+      "src": "01_assets/photos/shot_05.jpg",
+      "dur": 3.5,
+      "motion": "push_in_fast",
+      "transition": "dip_black",
+      "tdur": 0.5,
+      "fit": "cover",
+      "_replace_with": "the theory"
+    },
+    {
+      "src": "01_assets/photos/shot_06.jpg",
+      "dur": 4.0,
+      "motion": "push_in_slow",
+      "transition": "dissolve",
+      "tdur": 1.0,
+      "fit": "cover",
+      "_replace_with": "unanswered question (end on open loop)"
+    }
+  ],
+  "graphics": [
+    {
+      "template": "headline",
+      "text": "NO ONE CAN EXPLAIN THIS",
+      "role": "cinematic",
+      "size": 96,
+      "start": 0.2,
+      "dur": 2.6,
+      "accent": "#4FA3FF",
+      "style": "slide"
+    },
+    {
+      "template": "date",
+      "text": "03:17 AM",
+      "start": 3.3,
+      "dur": 2.6,
+      "y": 0.2
+    },
+    {
+      "template": "label",
+      "text": "UNVERIFIED",
+      "start": 10.2,
+      "dur": 2.4,
+      "box": "#4FA3FF"
+    },
+    {
+      "template": "headline",
+      "text": "WHAT DO YOU THINK?",
+      "size": 90,
+      "start": 17.5,
+      "dur": 2.8,
+      "accent": "#4FA3FF",
+      "style": "slide"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "words_file": "02_audio/voice/vo.words.json",
+    "offset": 0.3,
+    "max_words": 3,
+    "size": 74,
+    "y": 0.72,
+    "highlight": "#FFD400"
+  },
+  "audio": {
+    "target_lufs": -14,
+    "true_peak": -1.0,
+    "voice": [
+      {
+        "src": "02_audio/voice/vo.wav",
+        "start": 0.3,
+        "preset": "suspense_narration",
+        "gain_db": 0
+      }
+    ],
+    "music": [
+      {
+        "src": "05_MUSIC_LIBRARY/dark_mystery_suspense/STUDIO_dark_suspense_drone_pulse.wav",
+        "start": 0,
+        "end": 20.5,
+        "fade_in": 1.5,
+        "fade_out": 2.5,
+        "duck": true
+      }
+    ],
+    "sfx": [
+      {
+        "src": "04_SOUND_EFFECTS/01_cinematic/suspense_hits/STUDIO_suspense_hit_01.wav",
+        "start": 0,
+        "gain_db": -5,
+        "_at_shot": 1
+      },
+      {
+        "src": "04_SOUND_EFFECTS/05_atmospheric/drones/STUDIO_drone_mystery_20s.wav",
+        "start": 3.0,
+        "gain_db": -20,
+        "_at_shot": 2
+      },
+      {
+        "src": "04_SOUND_EFFECTS/06_additional/heartbeat/STUDIO_heartbeat_62bpm.wav",
+        "start": 6.5,
+        "gain_db": -12,
+        "_at_shot": 3
+      },
+      {
+        "src": "04_SOUND_EFFECTS/02_transitions/glitch/STUDIO_glitch_01.wav",
+        "start": 9.9,
+        "gain_db": -12,
+        "_at_shot": 4
+      },
+      {
+        "src": "04_SOUND_EFFECTS/02_transitions/reverse/STUDIO_whoosh_reverse.wav",
+        "start": 11.7,
+        "gain_db": -10,
+        "_at_shot": 5
+      },
+      {
+        "src": "04_SOUND_EFFECTS/01_cinematic/bass_hits/STUDIO_sub_boom_01.wav",
+        "start": 16.5,
+        "gain_db": -5,
+        "_at_shot": 6
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "file": "08_OVERLAYS/smoke/smoke_fog_drift_SCREEN.mp4",
+      "blend": "screen",
+      "opacity": 0.35,
+      "start": 0,
+      "dur": 20.5
+    }
+  ],
+  "export": [
+    "instagram_reels"
+  ],
+  "_timeline_starts": [
+    0.0,
+    3.0,
+    6.5,
+    10.0,
+    13.0,
+    16.5
+  ],
+  "_total_seconds": 20.5
+}

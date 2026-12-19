@@ -1,0 +1,244 @@
+{
+  "_template": "Historical Documentary Reel",
+  "_notes": "Archive look on period images, clean look on modern ones. Always label archive vs reconstruction.",
+  "_structure": [
+    "HOOK date + place over archive image",
+    "MAP: where",
+    "WHO: name title",
+    "EVIDENCE: newspaper / document",
+    "MOMENT",
+    "AFTERMATH",
+    "LEGACY + final line"
+  ],
+  "meta": {
+    "title": "CHANGE_ME",
+    "format": "9x16",
+    "fps": 30
+  },
+  "style": {
+    "lut": "04_Warm_Historical",
+    "lut_mix": 0.8,
+    "grain": 0.3,
+    "vignette": "vignette_soft"
+  },
+  "video": [
+    {
+      "src": "01_assets/photos/shot_01.jpg",
+      "dur": 3.0,
+      "motion": "push_in",
+      "transition": "cut",
+      "tdur": 0.4,
+      "fit": "blur_fill",
+      "_replace_with": "HOOK: iconic archive photo of the event",
+      "look": "archive"
+    },
+    {
+      "src": "01_assets/photos/shot_02.jpg",
+      "dur": 3.5,
+      "motion": "pan_right",
+      "transition": "dissolve",
+      "tdur": 0.8,
+      "fit": "blur_fill",
+      "_replace_with": "map of the region / era"
+    },
+    {
+      "src": "01_assets/photos/shot_03.jpg",
+      "dur": 3.5,
+      "motion": "push_in_slow",
+      "transition": "dip_black",
+      "tdur": 0.7,
+      "fit": "blur_fill",
+      "_replace_with": "portrait of the key figure",
+      "look": "archive"
+    },
+    {
+      "src": "01_assets/photos/shot_04.jpg",
+      "dur": 3.5,
+      "motion": "pan_left",
+      "transition": "film_burn",
+      "tdur": 0.6,
+      "fit": "blur_fill",
+      "_replace_with": "document / letter / newspaper",
+      "look": "archive",
+      "accent": "film_burn"
+    },
+    {
+      "src": "01_assets/photos/shot_05.jpg",
+      "dur": 3.5,
+      "motion": "push_in",
+      "transition": "dissolve",
+      "tdur": 0.8,
+      "fit": "blur_fill",
+      "_replace_with": "the decisive moment",
+      "look": "archive"
+    },
+    {
+      "src": "01_assets/photos/shot_06.jpg",
+      "dur": 3.5,
+      "motion": "pull_out",
+      "transition": "dip_black",
+      "tdur": 0.7,
+      "fit": "blur_fill",
+      "_replace_with": "aftermath"
+    },
+    {
+      "src": "01_assets/photos/shot_07.jpg",
+      "dur": 4.0,
+      "motion": "push_in_slow",
+      "transition": "dissolve",
+      "tdur": 1.0,
+      "fit": "blur_fill",
+      "_replace_with": "legacy today (modern photo)"
+    }
+  ],
+  "graphics": [
+    {
+      "template": "date",
+      "text": "24 NOVEMBER 1971",
+      "start": 0.3,
+      "dur": 2.6,
+      "y": 0.18
+    },
+    {
+      "template": "label",
+      "text": "ARCHIVE PHOTO",
+      "start": 0.3,
+      "dur": 2.5,
+      "y": 0.06
+    },
+    {
+      "template": "location",
+      "text": "PLACE NAME",
+      "sub": "00.00° N, 00.00° E",
+      "start": 3.4,
+      "dur": 3.0,
+      "y": 0.78
+    },
+    {
+      "template": "lower_third",
+      "text": "FULL NAME",
+      "sub": "who they were",
+      "start": 7.0,
+      "dur": 3.0
+    },
+    {
+      "template": "newspaper",
+      "masthead": "THE DAILY CHRONICLE",
+      "date": "NOVEMBER 25, 1971",
+      "headline": "NEWSPAPER HEADLINE",
+      "start": 10.2,
+      "dur": 3.2
+    },
+    {
+      "template": "timeline",
+      "events": [
+        [
+          "1969",
+          "before"
+        ],
+        [
+          "1971",
+          "event"
+        ],
+        [
+          "1980",
+          "after"
+        ]
+      ],
+      "start": 17.3,
+      "dur": 3.2,
+      "y": 0.5
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "words_file": "02_audio/voice/vo.words.json",
+    "offset": 0.3,
+    "max_words": 3,
+    "size": 74,
+    "y": 0.72,
+    "highlight": "#FFD400"
+  },
+  "audio": {
+    "target_lufs": -14,
+    "true_peak": -1.0,
+    "voice": [
+      {
+        "src": "02_audio/voice/vo.wav",
+        "start": 0.3,
+        "preset": "deep_documentary_voice",
+        "gain_db": 0
+      }
+    ],
+    "music": [
+      {
+        "src": "05_MUSIC_LIBRARY/historical_epic_orchestral/STUDIO_epic_taiko_build_90bpm_Dm.wav",
+        "start": 0,
+        "end": 24.5,
+        "fade_in": 1.5,
+        "fade_out": 2.5,
+        "duck": true
+      }
+    ],
+    "sfx": [
+      {
+        "src": "04_SOUND_EFFECTS/01_cinematic/bass_hits/STUDIO_sub_boom_01.wav",
+        "start": 0,
+        "gain_db": -5,
+        "_at_shot": 1
+      },
+      {
+        "src": "04_SOUND_EFFECTS/03_documentary/projector/STUDIO_film_projector_loop_10s.wav",
+        "start": 3.0,
+        "gain_db": -22,
+        "_at_shot": 2
+      },
+      {
+        "src": "04_SOUND_EFFECTS/03_documentary/camera/STUDIO_camera_shutter.wav",
+        "start": 6.45,
+        "gain_db": -8,
+        "_at_shot": 3
+      },
+      {
+        "src": "04_SOUND_EFFECTS/03_documentary/typewriter/STUDIO_typewriter_6s.wav",
+        "start": 10.0,
+        "gain_db": -16,
+        "_at_shot": 4
+      },
+      {
+        "src": "04_SOUND_EFFECTS/01_cinematic/suspense_hits/STUDIO_suspense_hit_01.wav",
+        "start": 13.5,
+        "gain_db": -5,
+        "_at_shot": 5
+      },
+      {
+        "src": "04_SOUND_EFFECTS/01_cinematic/impacts/STUDIO_impact_cinematic_01.wav",
+        "start": 20.5,
+        "gain_db": -4,
+        "_at_shot": 7
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "file": "08_OVERLAYS/dust_scratches/dust_scratches_old_film_SCREEN.mp4",
+      "blend": "screen",
+      "opacity": 0.5,
+      "start": 0,
+      "dur": 24.5
+    }
+  ],
+  "export": [
+    "instagram_reels"
+  ],
+  "_timeline_starts": [
+    0.0,
+    3.0,
+    6.5,
+    10.0,
+    13.5,
+    17.0,
+    20.5
+  ],
+  "_total_seconds": 24.5
+}

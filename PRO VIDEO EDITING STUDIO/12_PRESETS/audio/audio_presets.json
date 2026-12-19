@@ -1,0 +1,48 @@
+{
+  "_doc": "ffmpeg audio filter chains. Order: clean -> tone -> dynamics -> safety. Voice always sits 8-12 dB above music. Edit values here; tools/studio.py and tools/audio_tool.py read this file.",
+  "voice_over_clean": {
+    "desc": "Neutral, clear narration (default). Home/USB mic, light room.",
+    "chain": "highpass=f=80,afftdn=nr=10:nf=-45:tn=1,equalizer=f=250:t=q:w=1.2:g=-3,equalizer=f=3500:t=q:w=1.0:g=2.5,highshelf=f=10000:g=2,deesser=i=0.4:m=0.5:f=0.5,acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=3dB,alimiter=limit=0.89:level=false"
+  },
+  "deep_documentary_voice": {
+    "desc": "Warm, authoritative documentary narrator (chest + presence).",
+    "chain": "highpass=f=65,afftdn=nr=10:nf=-45:tn=1,lowshelf=f=140:g=3,equalizer=f=320:t=q:w=1.4:g=-2.5,equalizer=f=2800:t=q:w=1.2:g=2,highshelf=f=9000:g=1,deesser=i=0.45:m=0.5:f=0.5,acompressor=threshold=-22dB:ratio=4:attack=8:release=120:makeup=4dB,alimiter=limit=0.89:level=false"
+  },
+  "cinematic_voice": {
+    "desc": "Trailer-style voice: heavy low end, tight compression, subtle small-room tail.",
+    "chain": "highpass=f=60,afftdn=nr=10:nf=-45:tn=1,lowshelf=f=120:g=4,equalizer=f=400:t=q:w=1.5:g=-3,equalizer=f=3000:t=q:w=1:g=3,deesser=i=0.5:m=0.5:f=0.5,acompressor=threshold=-24dB:ratio=5:attack=3:release=100:makeup=5dB,aecho=0.8:0.5:35|70:0.12|0.06,alimiter=limit=0.89:level=false"
+  },
+  "sports_commentary": {
+    "desc": "Energetic commentary: cuts boom, strong presence to cut through crowd beds.",
+    "chain": "highpass=f=100,afftdn=nr=8:nf=-42:tn=1,equalizer=f=300:t=q:w=1.2:g=-3,equalizer=f=2500:t=q:w=1:g=4,highshelf=f=8000:g=2,deesser=i=0.4:m=0.5:f=0.5,acompressor=threshold=-18dB:ratio=5:attack=2:release=60:makeup=4dB,alimiter=limit=0.89:level=false"
+  },
+  "suspense_narration": {
+    "desc": "Intimate, dark narration: softened highs, close & compressed, long faint tail.",
+    "chain": "highpass=f=70,afftdn=nr=12:nf=-48:tn=1,lowshelf=f=150:g=2,equalizer=f=3000:t=q:w=1:g=1,lowpass=f=12000,deesser=i=0.5:m=0.5:f=0.5,acompressor=threshold=-24dB:ratio=4:attack=10:release=150:makeup=4dB,aecho=0.8:0.4:120|240:0.10|0.05,alimiter=limit=0.89:level=false"
+  },
+  "podcast_voice": {
+    "desc": "Talking-head / podcast: natural, gentle compression, gate-like noise floor.",
+    "chain": "highpass=f=75,afftdn=nr=14:nf=-50:tn=1,equalizer=f=200:t=q:w=1:g=-2,equalizer=f=4000:t=q:w=1:g=2,deesser=i=0.35:m=0.5:f=0.5,acompressor=threshold=-21dB:ratio=2.5:attack=10:release=150:makeup=3dB,alimiter=limit=0.89:level=false"
+  },
+  "raw": {"desc": "No processing (already mastered voice).", "chain": "anull"},
+  "music_ducking": {
+    "desc": "Sidechain ducking of the music bus by the voice bus.",
+    "sidechain": "sidechaincompress=threshold=0.025:ratio=10:attack=15:release=450:makeup=1",
+    "music_bed_gain_db": -16,
+    "music_no_voice_gain_db": -8
+  },
+  "sfx_mixing": {
+    "desc": "SFX bus: slight glue compression; individual hits set by gain_db in project.json.",
+    "bus_chain": "acompressor=threshold=-14dB:ratio=2:attack=5:release=120,alimiter=limit=0.95:level=false",
+    "default_gain_db": -6,
+    "impact_gain_db": -3,
+    "whoosh_gain_db": -9,
+    "ambience_gain_db": -20
+  },
+  "loudness_targets": {
+    "instagram_reels": {"I": -14, "TP": -1.0, "LRA": 9},
+    "youtube": {"I": -14, "TP": -1.0, "LRA": 11},
+    "podcast": {"I": -16, "TP": -1.5, "LRA": 8},
+    "broadcast_ebu": {"I": -23, "TP": -1.0, "LRA": 15}
+  }
+}
