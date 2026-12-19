@@ -1,0 +1,8 @@
+{
+  "STUDIO_emotional_piano_66bpm_Am.wav": {"energy": 1, "tension": 2, "bpm": 66, "build": 2, "story": "emotional biography, loss, legacy, voice-over storytelling"},
+  "STUDIO_dark_suspense_drone_pulse.wav": {"energy": 2, "tension": 5, "bpm": "free → 60-130 pulse", "build": 3, "story": "mystery, crime, unexplained, horror-adjacent"},
+  "STUDIO_epic_taiko_build_90bpm_Dm.wav": {"energy": 4, "tension": 4, "bpm": 90, "build": 5, "story": "history, war, empires, powerful endings, trailers"},
+  "STUDIO_sports_drive_124bpm.wav": {"energy": 5, "tension": 3, "bpm": 124, "build": 4, "story": "football, comeback, motivation (drop at 62%)"},
+  "STUDIO_investigation_pulse_84bpm.wav": {"energy": 3, "tension": 4, "bpm": 84, "build": 2, "story": "crime investigation, detective work, evidence"},
+  "STUDIO_ambient_neutral_bed.wav": {"energy": 1, "tension": 1, "bpm": "free", "build": 1, "story": "talking head, podcast, calm explainers"}
+}

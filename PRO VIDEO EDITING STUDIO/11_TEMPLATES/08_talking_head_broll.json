@@ -1,0 +1,130 @@
+{
+  "_template": "Talking Head + B-Roll",
+  "_notes": "Voice comes from the talking-head clip: extract it with new_project.py (02_audio/voice/vo.wav) — video clips are rendered muted.",
+  "_structure": [
+    "A-roll carries audio for the whole piece",
+    "B-roll every 3-5s over jump cuts",
+    "punch-in 112% on alternate A-roll cuts"
+  ],
+  "meta": {
+    "title": "CHANGE_ME",
+    "format": "9x16",
+    "fps": 30
+  },
+  "style": {
+    "lut": "08_Natural_Skin_Tones",
+    "lut_mix": 0.5,
+    "grain": 0.0,
+    "vignette": "vignette_soft"
+  },
+  "video": [
+    {
+      "src": "01_assets/video/talking_head.mp4",
+      "type": "video",
+      "dur": 4.0,
+      "transition": "cut",
+      "trim": [
+        0,
+        null
+      ],
+      "_replace_with": "A-roll: speaker (first 4s)"
+    },
+    {
+      "src": "01_assets/photos/shot_02.jpg",
+      "dur": 3.0,
+      "motion": "push_in",
+      "transition": "cut",
+      "tdur": 0.0,
+      "fit": "cover",
+      "_replace_with": "B-roll illustrating sentence 2"
+    },
+    {
+      "src": "01_assets/video/talking_head.mp4",
+      "type": "video",
+      "dur": 4.0,
+      "transition": "cut",
+      "trim": [
+        7,
+        null
+      ],
+      "zoom": [
+        1.12,
+        1.12
+      ],
+      "_replace_with": "A-roll punch-in (jump-cut cover)"
+    },
+    {
+      "src": "01_assets/photos/shot_04.jpg",
+      "dur": 3.0,
+      "motion": "pan_left",
+      "transition": "cut",
+      "tdur": 0.0,
+      "fit": "cover",
+      "_replace_with": "B-roll 2"
+    },
+    {
+      "src": "01_assets/video/talking_head.mp4",
+      "type": "video",
+      "dur": 4.0,
+      "transition": "cut",
+      "trim": [
+        14,
+        null
+      ],
+      "_replace_with": "A-roll"
+    }
+  ],
+  "graphics": [
+    {
+      "template": "lower_third",
+      "text": "SPEAKER NAME",
+      "sub": "title",
+      "start": 0.6,
+      "dur": 3.2
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "words_file": "02_audio/voice/vo.words.json",
+    "offset": 0.3,
+    "max_words": 3,
+    "size": 74,
+    "y": 0.72,
+    "highlight": "#FFD400"
+  },
+  "audio": {
+    "target_lufs": -14,
+    "true_peak": -1.0,
+    "voice": [
+      {
+        "src": "02_audio/voice/vo.wav",
+        "start": 0.3,
+        "preset": "podcast_voice",
+        "gain_db": 0
+      }
+    ],
+    "music": [
+      {
+        "src": "05_MUSIC_LIBRARY/ambient_background/STUDIO_ambient_neutral_bed.wav",
+        "start": 0,
+        "end": 18.0,
+        "fade_in": 1.5,
+        "fade_out": 2.5,
+        "duck": true
+      }
+    ],
+    "sfx": []
+  },
+  "overlays": [],
+  "export": [
+    "instagram_reels"
+  ],
+  "_timeline_starts": [
+    0.0,
+    4.0,
+    7.0,
+    11.0,
+    14.0
+  ],
+  "_total_seconds": 18.0
+}

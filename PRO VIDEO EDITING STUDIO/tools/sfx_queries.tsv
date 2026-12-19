@@ -1,0 +1,45 @@
+cinematic impact	01_cinematic/impacts	3	10
+deep bass hit	01_cinematic/bass_hits	3	10
+riser	01_cinematic/risers	3	15
+downlifter	01_cinematic/downlifters	2	12
+suspense hit	01_cinematic/suspense_hits	2	12
+trailer hit	01_cinematic/trailer	3	12
+braam	01_cinematic/trailer	2	15
+whoosh	02_transitions/whoosh	4	4
+fast swoosh	02_transitions/swish	3	3
+swish	02_transitions/swish	2	3
+reverse whoosh	02_transitions/reverse	2	6
+glitch	02_transitions/glitch	3	4
+sweep transition	02_transitions/sweeps	2	6
+camera shutter	03_documentary/camera	3	3
+camera focus	03_documentary/camera	2	4
+film projector	03_documentary/projector	2	30
+tape recorder	03_documentary/radio_tape	2	15
+radio static	03_documentary/radio_tape	2	15
+paper rustle	03_documentary/paper	2	8
+newspaper	03_documentary/paper	2	10
+typewriter	03_documentary/typewriter	3	15
+stadium crowd	04_sports/crowd	3	40
+football crowd	04_sports/crowd	2	40
+crowd cheer	04_sports/crowd	2	20
+referee whistle	04_sports/whistle	3	4
+kick ball	04_sports/impact	3	3
+crowd tension	04_sports/tension	2	30
+wind	05_atmospheric/wind	3	40
+desert wind	05_atmospheric/wind	2	40
+rain	05_atmospheric/rain_thunder	2	40
+thunder	05_atmospheric/rain_thunder	3	20
+fire crackling	05_atmospheric/fire	2	40
+night crickets	05_atmospheric/night	2	40
+room tone	05_atmospheric/room_tone	2	40
+dark ambience	05_atmospheric/drones	2	40
+drone suspense	05_atmospheric/drones	2	40
+heartbeat	06_additional/heartbeat	2	20
+clock ticking	06_additional/clock	2	20
+footsteps	06_additional/footsteps	2	15
+horse hooves	06_additional/horses	2	20
+metal impact	06_additional/metal_glass	2	5
+glass break	06_additional/metal_glass	2	5
+door slam	06_additional/doors	2	5
+notification	06_additional/ui_digital	3	3
+digital glitch	06_additional/ui_digital	2	4

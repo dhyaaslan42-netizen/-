@@ -1,0 +1,397 @@
+{
+  "_template": "Historical Documentary Reel",
+  "_notes": "Archive look on period images, clean look on modern ones. Always label archive vs reconstruction.",
+  "_structure": [
+    "HOOK date + place over archive image",
+    "MAP: where",
+    "WHO: name title",
+    "EVIDENCE: newspaper / document",
+    "MOMENT",
+    "AFTERMATH",
+    "LEGACY + final line"
+  ],
+  "meta": {
+    "title": "DB_Cooper_AR_Test",
+    "format": "9x16",
+    "fps": 30
+  },
+  "style": {
+    "lut": "02_Dark_Documentary",
+    "lut_mix": 0.7,
+    "grain": 0.28,
+    "vignette": "vignette_soft"
+  },
+  "video": [
+    {
+      "src": "01_assets/photos/fbi_sketch_A.jpg",
+      "dur": 6.0,
+      "motion": "push_in_slow",
+      "focus": [
+        0.5,
+        0.35
+      ],
+      "fit": "blur_fill",
+      "look": "archive",
+      "transition": "cut"
+    },
+    {
+      "src": "01_assets/photos/northwest_orient_727_1970.jpg",
+      "dur": 6.5,
+      "motion": "pan_left",
+      "fit": "cover",
+      "look": "archive",
+      "transition": "dissolve",
+      "tdur": 0.7
+    },
+    {
+      "src": "01_assets/maps/oregon_washington_1859_crop.jpg",
+      "dur": 5.06,
+      "motion": "static",
+      "fit": "blur_fill",
+      "transition": "dip_black",
+      "tdur": 0.5
+    },
+    {
+      "src": "01_assets/photos/fbi_sketch_B_1973.jpg",
+      "dur": 5.58,
+      "motion": "push_in",
+      "focus": [
+        0.5,
+        0.3
+      ],
+      "fit": "blur_fill",
+      "look": "archive",
+      "transition": "whip_left",
+      "tdur": 0.35
+    },
+    {
+      "src": "01_assets/documents/fbi_wanted_poster.jpg",
+      "dur": 6.54,
+      "motion": "pan_down",
+      "fit": "cover",
+      "focus": [
+        0.5,
+        0.2
+      ],
+      "transition": "film_burn",
+      "tdur": 0.6
+    },
+    {
+      "src": "01_assets/photos/northwest_orient_727_1970.jpg",
+      "dur": 4.4,
+      "motion": "push_in_right",
+      "fit": "cover",
+      "look": "flashback",
+      "transition": "flash",
+      "tdur": 0.25
+    },
+    {
+      "src": "01_assets/photos/northwest_orient_727_1970.jpg",
+      "dur": 6.22,
+      "motion": "push_in_fast",
+      "fit": "cover",
+      "look": "archive_bw",
+      "transition": "glitch",
+      "tdur": 0.3,
+      "zoom": [
+        1.25,
+        1.6
+      ],
+      "focus": [
+        0.35,
+        0.5
+      ]
+    },
+    {
+      "src": "01_assets/photos/fbi_sketch_A.jpg",
+      "dur": 7.5,
+      "motion": "pull_out",
+      "fit": "blur_fill",
+      "look": "archive_bw",
+      "transition": "dip_black",
+      "tdur": 0.6
+    }
+  ],
+  "graphics": [
+    {
+      "template": "label",
+      "text": "رسم أرشيفي — FBI",
+      "start": 0.2,
+      "dur": 5.2,
+      "y": 0.07
+    },
+    {
+      "template": "date",
+      "text": "٢٤ نوفمبر ١٩٧١",
+      "start": 0.6,
+      "dur": 4.8,
+      "y": 0.2,
+      "cps": 9
+    },
+    {
+      "template": "location",
+      "text": "بورتلاند، أوريغون",
+      "sub": "Northwest Orient · Flight 305",
+      "start": 6.4,
+      "dur": 5.4,
+      "y": 0.8
+    },
+    {
+      "template": "label",
+      "text": "خريطة تاريخية توضيحية (1859)",
+      "start": 12.7,
+      "dur": 4.6,
+      "y": 0.07
+    },
+    {
+      "template": "map_route",
+      "points": [
+        [
+          0.32,
+          0.595,
+          "PORTLAND"
+        ],
+        [
+          0.353,
+          0.373,
+          "SEATTLE"
+        ]
+      ],
+      "start": 12.8,
+      "dur": 4.6,
+      "darken": 0
+    },
+    {
+      "template": "lower_third",
+      "text": "دان كوبر",
+      "sub": "الاسم الذي اشترى به التذكرة",
+      "start": 18.06,
+      "dur": 4.6,
+      "y": 0.76
+    },
+    {
+      "template": "label",
+      "text": "نشرة FBI الأصلية",
+      "start": 23.44,
+      "dur": 5.6,
+      "y": 0.07
+    },
+    {
+      "template": "headline",
+      "text": "«معي قنبلة»",
+      "start": 28.1,
+      "dur": 2.0,
+      "y": 0.5,
+      "size": 130
+    },
+    {
+      "template": "stat",
+      "value": 200000,
+      "prefix": "$",
+      "label": "الفدية المطلوبة + ٤ مظلات",
+      "start": 30.08,
+      "dur": 3.8,
+      "y": 0.42
+    },
+    {
+      "template": "headline",
+      "text": "قفز… واختفى",
+      "style": "slide",
+      "start": 36.66,
+      "dur": 3.2,
+      "y": 0.42,
+      "size": 120
+    },
+    {
+      "template": "headline",
+      "text": "من هو دي بي كوبر؟",
+      "highlight": "لغز بلا حل منذ ١٩٧١",
+      "start": 40.3,
+      "dur": 4.4,
+      "y": 0.4,
+      "size": 110
+    },
+    {
+      "template": "cta",
+      "buttons": [
+        "تابع",
+        "شارك",
+        "احفظ"
+      ],
+      "colors": [
+        "#E50914",
+        "#1D9BF0",
+        "#F5B700"
+      ],
+      "start": 44.6,
+      "dur": 3.1,
+      "y": 0.84
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "words_file": "02_audio/voice/vo.words.json",
+    "offset": 0.3,
+    "max_words": 3,
+    "size": 74,
+    "y": 0.66,
+    "highlight": "#FFD400"
+  },
+  "audio": {
+    "target_lufs": -14,
+    "true_peak": -1.0,
+    "voice": [
+      {
+        "src": "02_audio/voice/vo.wav",
+        "start": 0.3,
+        "preset": "deep_documentary_voice",
+        "gain_db": 0
+      }
+    ],
+    "music": [
+      {
+        "src": "05_MUSIC_LIBRARY/dark_mystery_suspense/STUDIO_dark_suspense_drone_pulse.wav",
+        "start": 0,
+        "end": 34.0,
+        "fade_in": 1.0,
+        "fade_out": 0.6,
+        "duck": true,
+        "gain_db": -15
+      },
+      {
+        "src": "05_MUSIC_LIBRARY/historical_epic_orchestral/STUDIO_epic_taiko_build_90bpm_Dm.wav",
+        "start": 34.4,
+        "end": 47.8,
+        "offset": 40,
+        "fade_in": 0.3,
+        "fade_out": 2.0,
+        "duck": true,
+        "gain_db": -14
+      }
+    ],
+    "sfx": [
+      {
+        "src": "04_SOUND_EFFECTS/01_cinematic/impacts/STUDIO_impact_cinematic_01.wav",
+        "start": 0.0,
+        "gain_db": -5
+      },
+      {
+        "src": "04_SOUND_EFFECTS/03_documentary/projector/STUDIO_film_projector_loop_10s.wav",
+        "start": 0.0,
+        "gain_db": -26,
+        "dur": 10
+      },
+      {
+        "src": "04_SOUND_EFFECTS/02_transitions/whoosh/STUDIO_whoosh_soft.wav",
+        "start": 5.4,
+        "gain_db": -14
+      },
+      {
+        "src": "04_SOUND_EFFECTS/05_atmospheric/wind/STUDIO_wind_20s.wav",
+        "start": 6.0,
+        "gain_db": -26,
+        "dur": 11
+      },
+      {
+        "src": "04_SOUND_EFFECTS/02_transitions/whoosh/STUDIO_whoosh_fast.wav",
+        "start": 17.31,
+        "gain_db": -11
+      },
+      {
+        "src": "04_SOUND_EFFECTS/03_documentary/camera/STUDIO_camera_shutter.wav",
+        "start": 17.66,
+        "gain_db": -9
+      },
+      {
+        "src": "04_SOUND_EFFECTS/03_documentary/typewriter/STUDIO_typewriter_6s.wav",
+        "start": 23.44,
+        "gain_db": -20,
+        "dur": 4.2
+      },
+      {
+        "src": "04_SOUND_EFFECTS/01_cinematic/suspense_hits/STUDIO_suspense_hit_01.wav",
+        "start": 28.1,
+        "gain_db": -6
+      },
+      {
+        "src": "04_SOUND_EFFECTS/01_cinematic/impacts/STUDIO_impact_cinematic_02_tight.wav",
+        "start": 29.68,
+        "gain_db": -7
+      },
+      {
+        "src": "04_SOUND_EFFECTS/06_additional/heartbeat/STUDIO_heartbeat_110bpm_tense.wav",
+        "start": 29.68,
+        "gain_db": -16,
+        "dur": 4.2
+      },
+      {
+        "src": "04_SOUND_EFFECTS/01_cinematic/risers/STUDIO_riser_4s.wav",
+        "start": 30.08,
+        "gain_db": -14
+      },
+      {
+        "src": "04_SOUND_EFFECTS/02_transitions/glitch/STUDIO_glitch_01.wav",
+        "start": 33.98,
+        "gain_db": -12
+      },
+      {
+        "src": "04_SOUND_EFFECTS/01_cinematic/trailer/STUDIO_impact_trailer_huge.wav",
+        "start": 34.129999999999995,
+        "gain_db": -6
+      },
+      {
+        "src": "04_SOUND_EFFECTS/05_atmospheric/wind/STUDIO_desert_wind_20s.wav",
+        "start": 34.08,
+        "gain_db": -20,
+        "dur": 6
+      },
+      {
+        "src": "04_SOUND_EFFECTS/01_cinematic/trailer/STUDIO_braam_dark.wav",
+        "start": 40.3,
+        "gain_db": -8
+      },
+      {
+        "src": "04_SOUND_EFFECTS/06_additional/ui_digital/STUDIO_notification_01.wav",
+        "start": 44.7,
+        "gain_db": -16
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "file": "08_OVERLAYS/dust_scratches/dust_scratches_old_film_SCREEN.mp4",
+      "blend": "screen",
+      "opacity": 0.45,
+      "start": 0,
+      "dur": 12.5
+    },
+    {
+      "file": "08_OVERLAYS/smoke/smoke_fog_drift_SCREEN.mp4",
+      "blend": "screen",
+      "opacity": 0.35,
+      "start": 34.08,
+      "dur": 6.2
+    },
+    {
+      "file": "08_OVERLAYS/light_leaks/light_leak_01_warm_amber_SCREEN.mp4",
+      "blend": "screen",
+      "opacity": 0.4,
+      "start": 5.2,
+      "dur": 2.0
+    }
+  ],
+  "export": [
+    "instagram_reels"
+  ],
+  "_timeline_starts": [
+    0,
+    6.0,
+    12.5,
+    17.56,
+    23.14,
+    29.68,
+    34.08,
+    40.3
+  ],
+  "_total_seconds": 47.8
+}

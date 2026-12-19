@@ -1,0 +1,12 @@
+# heavy / regenerable
+13_PLUGINS/voice_models/
+13_PLUGINS/whisper_models/
+01_PROJECTS/*/04_render/
+15_EXPORTS/**/*.mp4
+15_EXPORTS/**/*.mov
+15_EXPORTS/_backups/
+__pycache__/
+*.tmp.mp4
+# full-quality masters (>100 MB GitHub limit); the review proxy is kept
+01_PROJECTS/*/05_exports/*_instagram_reels.mp4
+01_PROJECTS/*/05_exports/*_master_prores.mov
