@@ -168,6 +168,8 @@ FONTS = {
     'oswald': S + '/fonts/Oswald.ttf',
     'inter': S + '/fonts/Inter.ttf',
     'taj': S + '/fonts/Tajawal-ExtraBold.ttf',
+    # Year of the Camel (HadiType). Not committed: put the .otf in $SCR/fonts yourself.
+    'camel': S + '/fonts/TheYearofTheCamel-ExtraBold.otf',
 }
 
 @functools.lru_cache(maxsize=None)
@@ -184,9 +186,10 @@ def font(name, size, wght=None):
         f.set_variation_by_axes(vals)
     return f
 
-def text_mask(text, fname, size, wght=None, rtl=False, tracking=0, pad=40):
+def text_mask(text, fname, size, wght=None, rtl=False, tracking=0, pad=40, features=None):
     f = font(fname, size, wght)
     kw = dict(direction='rtl', language='ar') if rtl else {}
+    if features: kw['features'] = list(features)
     if tracking and not rtl:
         # manual letter spacing
         widths = [f.getlength(c) for c in text]
@@ -248,6 +251,31 @@ def text_flat(text, fname='mont', size=40, wght=600, rtl=False, col=(1, 1, 1), t
     out = np.zeros(m.shape + (4,), np.float32)
     out[:, :, :3] = col; out[:, :, 3] = m
     return out
+
+@functools.lru_cache(maxsize=None)
+def caption(text, size=108, fname='camel', max_w=W - 160, shadow=0.92):
+    """White Arabic caption with long swash finals and a soft black shadow. rgba float32"""
+    pad = 70
+    kw = dict(rtl=True, pad=pad, features=('swsh',))
+    m = text_mask(text, fname, size, **kw)
+    if m.shape[1] - 2 * pad > max_w:
+        m = text_mask(text, fname, int(size * max_w / (m.shape[1] - 2 * pad)), **kw)
+    h, w = m.shape
+    fat = cv2.dilate(m, np.ones((5, 5), np.uint8))
+    keep = np.ones((h, w), np.float32)
+    for sigma, gain, dy in ((16, 1.5, 6), (5, 1.7, 3)):  # wide soft layer, then tight dark one
+        sh = cv2.warpAffine(cv2.GaussianBlur(fat, (0, 0), sigma), np.float32([[1, 0, 0], [0, 1, dy]]), (w, h))
+        keep *= 1 - np.clip(sh * gain, 0, shadow)
+    a = m + (1 - keep) * (1 - m)
+    out = np.zeros((h, w, 4), np.float32)
+    out[:, :, :3] = (m / np.maximum(a, 1e-6))[:, :, None]
+    out[:, :, 3] = a
+    return out
+
+def draw_caption(img, text, t, a, b, cx=W / 2, cy=H * 0.70, fade=0.12, **kw):
+    """show a caption between times a and b (seconds)"""
+    al = env(t, a, b, fade, fade)
+    if al > 0.003: draw_flat(img, caption(text, **kw), cx, cy, al)
 
 def warp_sprite(rgba, cx, cy, scale=1.0, rot_y=0.0, rot_x=0.0, rot_z=0.0, persp=900.0):
     """Project a flat sprite rotated in 3D, centered at (cx,cy). Returns (patch, x0, y0)."""
