@@ -33,13 +33,8 @@ def taiko(v=1,f=58):
 def boom(v=1,d=3.2):
     t=tt(d); s=np.sin(2*np.pi*np.cumsum(30+55*np.exp(-t*8))/SR)*np.exp(-t*1.5)+.6*lp(r.normal(0,1,len(t)),500)*np.exp(-t*9)+.12*hp(r.normal(0,1,len(t)),2500)*np.exp(-t*26)
     return np.tanh(1.5*s)*v
-def whoosh(d=.7,lo=300,hi=3500):
-    n=int(d*SR); x=r.normal(0,1,n); out=np.zeros(n); w=1024; win=np.hanning(2*w)
-    for i in range(0,n-2*w,w):
-        k=i/n; f=lo+(hi-lo)*np.sin(np.pi*k)**1.5; out[i:i+2*w]+=bp(x[i:i+2*w],f*.6,f*1.6,1)*win
-    k=np.arange(n)/n; return out*np.sin(np.pi*k**1.4)**2*1.3
 def riser(d):
-    t=tt(d); k=t/d; return (np.sin(2*np.pi*np.cumsum(70*2**(2.6*k))/SR)*.4+bp(r.normal(0,1,len(t)),900,6000)*.5)*k**2.6
+    t=tt(d); k=t/d; return (np.sin(2*np.pi*np.cumsum(70*2**(2.6*k))/SR)*.6)*k**2.6
 def shutter():
     t=tt(.16); c=hp(r.normal(0,1,len(t)),1800); return c*(np.exp(-t*130)+.7*np.exp(-np.maximum(0,t-.07)*110)*(t>.07))*.6
 def crowd(d,chant=False):
@@ -79,13 +74,9 @@ mus=verb(mus,.45)
 g=np.ones(N); a,b=int(30.12*SR),int((REV-.004)*SR); g[a:b]=0; g[a-3000:a]=np.linspace(1,0,3000); mus*=g; mus[:,-int(.9*SR):]*=np.linspace(1,0,int(.9*SR))**1.5
 # ---- sfx tied to cuts
 put(sfx,boom(.8),.0,.34)
-for c,n in CUTS:
-    if n in("aerial","night","d9e1","staad","duel","k1","f995","spidey","derby","stadium"): put(sfx,whoosh(.62),c-.36,.17,r.uniform(-.5,.5))
 for c in (1.30,12.30): put(sfx,shutter(),c,.22,.2)
 for c,v in ((3.90,.9),(7.12,.55),(16.68,.6),(18.80,.55),(36.62,.7)): put(sfx,boom(v,2.4),c,.36)
 put(sfx,riser(2.5),27.66,.36); put(sfx,boom(1.0,4),REV,.85); put(sfx,taiko(1,40),REV,.6)
-put(sfx,whoosh(.5)[::-1],29.75,.16)
-for c in (38.72,39.0): put(sfx,whoosh(.4),c-.2,.08,-.6 if c<39 else .6)
 cr=np.zeros((2,N))
 for t0,d,gn,ch in ((1.5,4.0,.055,0),(8.4,2.0,.045,0),(12.2,2.3,.05,0),(16.6,9.1,.055,0),(REV+.05,6.4,.12,1),(36.4,2.3,.06,0),(44.3,1.85,.04,0)):
     for p in(-.8,.8): put(cr,fade(crowd(d,ch),.5,.7),t0,gn,p)

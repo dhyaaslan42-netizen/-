@@ -51,6 +51,10 @@ def over(fr,a,x,y,col,op=1):
     x,y=int(round(x)),int(round(y)); h,w=a.shape; X0,Y0,X1,Y1=max(x,0),max(y,0),min(x+w,W),min(y+h,H)
     if X1<=X0 or Y1<=Y0 or op<=0: return
     m=a[Y0-y:Y1-y,X0-x:X1-x,None]*op; r=fr[Y0:Y1,X0:X1]; r[:]=r*(1-m)+np.array(col,np.float32)*m
+def drop(fr,a,x,y,dx,dy,bl,op):   # true drop shadow: tight dark offset copy + softer falloff
+    def f():
+        p=cv2.copyMakeBorder(a,40,40,40,40,cv2.BORDER_CONSTANT); return np.clip(cv2.GaussianBlur(p,(0,0),bl)*1.35+cv2.GaussianBlur(p,(0,0),bl*3.2)*.8,0,1)
+    over(fr,(f() if a.shape[0]>300 else memo(("ds",id(a),bl),f)),x-40+dx,y-40+dy,(0,0,0),op)
 SUBY=1470
 def subs(fr,T):
     for pi,p in enumerate(P):
@@ -64,10 +68,10 @@ def subs(fr,T):
             fo=1-io((T-(end-.08))/.08) if end<nx-.01 else 1
             x=W/2+tot/2; vis=[t<=T+1/60 for t,_ in p]
             sh=memo(("sh",pi,sum(vis),size),lambda:shadow(p,ws,wd,gap,tot,vis))
-            fr*=1-sh[...,None]*.80*fo
+            fr*=1-sh[...,None]*.55*fo
             for (t0,w),(a,asc,pd),wi in zip(p,ws,wd):
                 if t0<=T+1/60:
-                    e=ease((T-t0+2/30)/.12); over(fr,a,x-wi-pd,SUBY-asc+(1-e)*16,GOLD if w[0]=="*" else (255,255,255),e*fo)
+                    e=ease((T-t0+2/30)/.12); drop(fr,a,x-wi-pd,SUBY-asc+(1-e)*16,6,8,3.2,.95*e*fo); over(fr,a,x-wi-pd,SUBY-asc+(1-e)*16,GOLD if w[0]=="*" else (255,255,255),e*fo)
                 x-=wi+gap
             return
 def shadow(p,ws,wd,gap,tot,vis):
@@ -82,7 +86,7 @@ def tag(fr,t,d,lines,y=250):
     if e<=0: return
     x=W-70; n=len(lines); cv2.rectangle(fr,(x+14,y-44),(x+18,int(y-44+(46*n+8)*e)),tuple(float(v) for v in GOLD),-1)
     for i,(s,sz,w) in enumerate(lines):
-        a,asc,pd=txt(s,(w,sz)); xx0=x-a.shape[1]+pd+(1-e)*24; b=memo(("tb",s,sz),lambda:cv2.GaussianBlur(a,(0,0),7)); over(fr,np.clip(b*1.5,0,1),xx0,y+i*46-asc,(0,0,0),e*.75); over(fr,a,xx0,y+i*46-asc,(240,240,240) if i==0 else (200,205,210),e)
+        a,asc,pd=txt(s,(w,sz)); xx0=x-a.shape[1]+pd+(1-e)*24; b=memo(("tb",s,sz),lambda:cv2.GaussianBlur(a,(0,0),7)); over(fr,np.clip(b*1.5,0,1),xx0,y+i*46-asc,(0,0,0),e*.75); drop(fr,a,xx0,y+i*46-asc,3,4,1.8,.95*e); over(fr,a,xx0,y+i*46-asc,(240,240,240) if i==0 else (200,205,210),e)
 # ---------- scenes
 def narr(fr,t,T,n):
     i=cv2.resize(fr,(W,H),interpolation=cv2.INTER_LANCZOS4); i=cv2.addWeighted(i,1.3,cv2.GaussianBlur(i,(0,0),1.6),-.3,0).astype(np.float32)
@@ -93,7 +97,7 @@ def narr(fr,t,T,n):
         bgd=o*(1-.5*dk)
         if e>0:
             a,asc,pd=memo("y12",lambda:lat("2012",470)); z=1.12-.12*e+.02*(T-7.1); q=cv2.resize(a,None,fx=z,fy=z); g=memo(("y12g",),lambda:cv2.GaussianBlur(a,(0,0),30)); g=cv2.resize(g,None,fx=z,fy=z)
-            over(bgd,g,W/2-q.shape[1]/2,500-q.shape[0]/2,(60,140,200),e*.45); over(bgd,q,W/2-q.shape[1]/2,500-q.shape[0]/2,(235,240,245),e*.96)
+            over(bgd,g,W/2-q.shape[1]/2,500-q.shape[0]/2,(0,0,0),e*.5); drop(bgd,q.copy() if 0 else a if z==1 else q,W/2-q.shape[1]/2,500-q.shape[0]/2,12,16,9,.9*e); over(bgd,q,W/2-q.shape[1]/2,500-q.shape[0]/2,(235,240,245),e*.96)
         o=bgd*(1-m)+o*m
     if 38.6<=T<41.45:
         for nm,x0,t0,hh in (("faisaly",300,38.72,250),("wehdat",780,39.0,250)):
