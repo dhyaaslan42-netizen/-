@@ -44,13 +44,13 @@ def put(f,m,col,shadow=.8,occ=None):
     s=np.maximum(cv2.GaussianBlur(np.roll(m,14,0),(0,0),22)*1.2,cv2.GaussianBlur(np.roll(m,7,0),(0,0),5)*.8).clip(0,1)*shadow
     if occ is not None: m=m*occ; s=s*occ
     return f*(1-s[...,None])*(1-m[...,None])+col*m[...,None]
-m9=mask("90",890,540,1012)
+m9=mask("90",860,540,1040)
 col=np.stack([.98-.30*np.clip((yy-700)/330,0,1),1.0-.06*np.clip((yy-700)/330,0,1),.96-.32*np.clip((yy-700)/330,0,1)],-1)*(1-.0*yy[...,None])
 occ=(1-stand)*(1-.62*cv2.GaussianBlur(sm,(0,0),2)*np.clip((yy-560)/260,0,1))
 f=put(f,m9,col,.75,occ)
 f*=(1-.5*np.exp(-(((xx-540)/520)**4+((yy-1500)/170)**4)))[...,None]
 G=np.array([.17,.92,.46],'f4')
-f=put(f,mask("تيفو ظلّ مرفوع",156,540,398,'rtl'),np.array([1,1,1],'f4'),.9)
+f=put(f,mask("تيفو ظلّ مرفوع",152,540,448,'rtl'),np.array([1,1,1],'f4'),.9)
 f=put(f,mask("دقيقة",318,540,1650,'rtl'),G,.95)
 f*= (1-.35*np.clip(((xx-540)/760)**2+((yy-960)/1250)**2-.35,0,1))[...,None]
 f+=cv2.GaussianBlur(np.random.default_rng(2).normal(0,1,(H,W)).astype('f4'),(0,0),.8)[...,None]*.014
