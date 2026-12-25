@@ -19,15 +19,15 @@ m9=np.maximum(mask("9",830,258,1016),mask("0",830,822,990)); g=np.clip((yy-470)/
 f=put(f,m9,np.stack([1-.10*g,1-.02*g,1-.10*g],-1),.8)
 f=put(f,np.clip(sm+bd,0,1),strip*sm[...,None]+(1-sm[...,None]),.9)
 # presenter: untouched pixels, scaled only
-z=1.72; a=np.load('cut_a.npy'); im_=np.load('cut_im.npy').astype('f4')/255
+z=1.8; a=np.load('cut_a.npy'); im_=np.load('cut_im.npy').astype('f4')/255
 a[:6]=0
 ys,xs=np.where(a[:420]>.5); hx=xs.mean(); top=ys.min(); print('head',hx,top)
 M=np.array([[z,0,540-hx*z],[0,z,770-top*z]]); P_=cv2.warpAffine(im_,M,(W,H),flags=cv2.INTER_LANCZOS4,borderMode=cv2.BORDER_REPLICATE).clip(0,1); al=cv2.warpAffine(a,M,(W,H),flags=cv2.INTER_CUBIC).clip(0,1); al=np.clip((al-.25)/.65,0,1)
-P_=np.clip(P_+.35*(P_-cv2.GaussianBlur(P_,(0,0),2)),0,1)
+P_=np.clip(P_*np.array([1.10,1.05,.95],'f4'),0,1); P_=np.clip(P_+.18*(P_-cv2.GaussianBlur(P_,(0,0),1.6)),0,1)
 o_=cv2.GaussianBlur(cv2.dilate((al>.5).astype('f4'),cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(23,23))),(0,0),1.3)
 f*=(1-.8*cv2.GaussianBlur(np.roll(o_,16,0),(0,0),26))[...,None]
 f=f*(1-o_[...,None])+o_[...,None]*1.0; f=f*(1-al[...,None])+P_*al[...,None]
-f*=(1-.93*np.clip((yy-1270)/420,0,1)**1.1)[...,None]
+f*=(1-.93*np.clip((yy-1330)/400,0,1)**1.1)[...,None]
 f=put(f,mask("تيفو ظلّ مرفوع",150,540,446,'rtl'),np.array([1,1,1],'f4'),.9)
 f=put(f,mask("دقيقة",330,540,1655,'rtl'),G,1.0)
 f+=cv2.GaussianBlur(np.random.default_rng(2).normal(0,1,(H,W)).astype('f4'),(0,0),.8)[...,None]*.010
