@@ -1,0 +1,2 @@
+cd /tmp/claude-0/s/555668909978/scratchpad; n=$(ls v$1.py >/dev/null; case $1 in 1) echo Ultras_Version_01_Underground;; 2) echo Ultras_Version_02_Terrace;; 3) echo Ultras_Version_03_Investigation;; esac)
+nice ffmpeg -v error -y -i vid$1.mp4 -i mix$1.wav -map 0:v -map 1:a -c:v libx264 -preset medium -crf 19 -maxrate 16M -bufsize 28M -profile:v high -level 4.2 -pix_fmt yuv420p -r 30 -g 60 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:a aac -b:a 320k -ar 48000 -movflags +faststart -shortest out/$n.mp4 && ls -la out/$n.mp4
