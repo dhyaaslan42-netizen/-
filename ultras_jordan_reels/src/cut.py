@@ -18,6 +18,14 @@ m=[runs[0]]
 for r in runs[1:]:
   if (r[0]-m[-1][1])*5<130: m[-1][1]=r[1]
   else: m.append(r)
+# hysteresis: keep quiet word endings/onsets (final م، ت، ة) that sit below the main threshold
+for k,r in enumerate(m):
+  lim=m[k+1][0] if k+1<len(m) else n
+  q=[i for i in range(r[1],min(r[1]+34,lim)) if e[i]>-59]
+  if q: r[1]=q[-1]+1
+  p0=m[k-1][1] if k else 0
+  q=[i for i in range(max(r[0]-12,p0),r[0]) if e[i]>-59]
+  if q: r[0]=q[0]
 runs=[(x*.005,y*.005) for x,y in m]
 def build(gap):
   """keep list of (src0,src1); each pause reduced to ~gap seconds, rounded so total stays on frame grid"""

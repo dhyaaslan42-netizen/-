@@ -93,10 +93,12 @@ SC.append((T[79],still("dqq6LzAs9qw.maxresdefault",1.0,.3,.7,.5))); SC.append(((
 SC.append((T[80]+.02,still("oM2P6Dr0Esw.maxres3",1.0,.25,.55,.5))); SC.append(((T[80]+T[81])/2,still("VigGs8zwyq0.hq3",1.0,.3,.6,.5,0)))
 SC.append((T[81],vid("b",14,1.0,.5,.5,1,1.2))); SC.append((T[82],vid("a",10.6,1.0,.4,.6,0,1.2)))
 SC.append((T[83],head))
+Q=[neutral(vid("b",14.2,1.25,.5,.47,1,.5)),neutral(vid("a",9.,1.35,.3,.6,0,.5)),neutral(vid("b",6.2,1.6,.5,.48,1,.5)),neutral(vid("a",15.6,1.7,.2,.7,0,.5))]
 @scene(C.voice_end+.05)
-def _(t,t0,t1):  # floodlights die: 3D stadium, clearly tagged as illustrative
-  d=t-t0; a=asset(f"bl/stadium_{int(cl(66-d*34,1,66)):03d}"); F=cv2.resize(a[...,:3],(W,H),interpolation=cv2.INTER_CUBIC); F=np.ascontiguousarray(rgbs(F,14*math.exp(-d*9)))
-  blit(F,text("مشهد توضيحي ثلاثي الأبعاد","Medium",28,(210,215,225),5),540,1640,1,0,.8); return (F*(1-io((d-1.1)/.5))).astype(np.uint8)
+def _(t,t0,t1):  # real crowd, one step darker on every floodlight clunk, then black
+  d=t-t0; k=0 if d<.3 else min(4,1+int((d-.3)/.25)); s0=t0+(0 if k==0 else .3+(k-1)*.25)
+  if k==4: return np.zeros((H,W,3),np.uint8)
+  return (np.ascontiguousarray(Q[k](t,s0,s0+.3))*[1,.72,.48,.28][k]).astype(np.uint8)
 SC.sort(key=lambda s:s[0])
 def sec(i): return GR if 12<=i<=45 or i==8 else BL if 47<=i<=73 or i==6 else YE
 def wf(F,s,i,dt,act,cx,cy,w,size,key):
